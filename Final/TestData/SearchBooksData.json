@@ -1,0 +1,14 @@
+[
+    {
+        "BookName":"Design",
+        "Type":"special" 
+    },
+    {
+        "BookName":"design",
+        "Type":"normal"
+    },
+    {
+        "BookName":"Git Pocket Guide",
+        "Type":"delete"
+    }
+]

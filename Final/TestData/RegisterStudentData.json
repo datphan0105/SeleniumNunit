@@ -1,0 +1,26 @@
+[
+    {
+        "FirstName":"Dat",
+        "LastName":"Phan",
+        "Email":"testfinal1@gmail.com",
+        "Mobile":"0123456789",
+        "Day":"01",
+        "Month":"May",
+        "Year":"2003",
+        "Subjects":"Maths",
+        "Picture":"C:\\Users\\Admin\\OneDrive\\Desktop\\NashTech\\AutomationTest\\fianlpicture.jpg",
+        "CurrentAddress":"Etown 1",
+        "State":"Haryana",
+        "City":"Panipat",
+        "Type":"all"
+    },
+    {
+        "FirstName":"Dat",
+        "LastName":"Phan",
+        "Mobile":"0123456789",
+        "Day":"01",
+        "Month":"May",
+        "Year":"2003",
+        "Type":"mandatory"
+    }
+]
